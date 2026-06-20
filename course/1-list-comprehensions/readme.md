@@ -37,14 +37,15 @@ my_thoughts_on_ice_cream = []
 for flavor in flavors:
     if flavor != 'chocolate':
         my_thoughts_on_ice_cream.append(f'I like {flavor} ice cream')
+```
 
-# Is the same as:
+Is the same as:
+
+```python
 my_thoughts_on_ice_cream = [f'I like {flavor} ice cream' for flavor in flavors if flavor != 'chocolate']
 ```
 
-So when confronted with more than one way to do things we have to ask ourselves which is best? Plenty of [bikeshedding](https://en.wikipedia.org/wiki/Law_of_triviality) has happened over this very topic.
-
-So here are a few things to consider:
+When confronted with more than one way to do things we have to ask ourselves which is best? Plenty of [bikeshedding](https://en.wikipedia.org/wiki/Law_of_triviality) has happened over this very topic, but here are a few things to consider:
 
 1. You are constantly going to make decisions that favor one or some of these things:
     - conciseness,
@@ -54,14 +55,14 @@ So here are a few things to consider:
     - reusability
 
     Make a conscious decision on what you value in a given codebase and stick to it (don't let the decision just be made for you).
-1. Some python codebases __LOVE__ comprehensions, so you'll need to know this syntax even if you don't care for it.
+1. Some Python codebases __LOVE__ comprehensions, so you'll need to know this syntax even if you don't care for it.
 1. There are some sharp edges to comprehensions — nesting is the big one (more on that next lesson).
 
 List comprehensions (when you're used to them) can communicate intent quickly and concisely.
 
 ## Assignment
 
-Boots has dropped a bottle of __for__getfulness and you can no longer use a for loop. Only odd-numbered incantations have magical power, and each must be amplified by 1,000,000. Return a list of all the odd incantations, each multiplied by 1_000_000.
+Boots has dropped a bottle of __for__getfulness and you can no longer use a __for__ loop. Only odd-numbered incantations have magical power, and each must be amplified by 1,000,000. Return a list of all the odd incantations, each multiplied by 1_000_000.
 
 
 ```python

@@ -2,9 +2,9 @@
 
 List comprehensions are great — until you nest them. That's when they stop being clever and start being cruel.
 
-## Two levels
+## Three levels
 
-Back at the ice cream shop. Say you have a list of cone kinds, each paired with a list of available flavors, and you want a flat list of every option:
+Back at the ice cream shop. Say you want to build every combination of cone, flavor, and topping:
 
 ```python
 cones = ['sugar cone', 'waffle cone']
@@ -25,7 +25,7 @@ Okay, that's pretty straightforward if a bit nested — can we use a comprehensi
 menu = [f'{flavor} {cone} with {topping}' for cone in cones for flavor in flavors for topping in toppings]
 ```
 
-Well, that's a bit longer, but it's nice and concise, and avoids some whitespace nesting — but what if we go deeper?
+It works, and avoids some whitespace nesting — but what if we add conditions?
 
 [inception meme, dream in a dream, or star wars "kylo more" meme]()
 
@@ -64,11 +64,11 @@ The bottle of __for__getfulness is beginning to wear off, but you're not quite t
 
 
 ```python
-incantations = ["abracadabra", "alakazam", "krazaam"] # Not Krazaam
+incantations = ["abracadabra", "alakazam", "Krazaam"] # Not Krazaam
 runes = ["wub", "wubwub", "wompwomp"] # Not wompwomp
 potential_wands = ['stick', 'branch', 'carrot'] # Not carrot
 
 # Your code that definitely doesn't use `for` here
-combinations = []
+combinations = ???
 ```
 

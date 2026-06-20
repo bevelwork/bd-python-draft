@@ -2,7 +2,7 @@
 
 > [!lane] Hey Zach, will you grab me a #2?
 
-Back at the ice cream shop. The menu board needs numbers, customers are calling out their "waffle, half whip, vanilla, with brownie bit" orders and having some "precooked" numbered options is just the thing.
+Back at the ice cream shop. The menu board needs numbers, customers are ordering by number and the board has none. 
 
 The instinct most folks reach for first is a manual counter:
 
@@ -19,7 +19,7 @@ for flavor in flavors:
 # 3. strawberry
 ```
 
-This is good, but it's such a common pattern that Python has a built-in for it. [`Enumerate`](https://docs.python.org/3/library/functions.html#enumerate) hands you both the index and the item on each pass, no counter needed:
+This works, but it's such a common pattern that Python has a built-in for it. [`enumerate`](https://docs.python.org/3/library/functions.html#enumerate) hands you both the index and the item on each pass, no counter needed:
 
 ```python
 flavors = ['vanilla', 'mint', 'strawberry']
@@ -33,7 +33,7 @@ for i, flavor in enumerate(flavors):
 ```
 
 
-> [!zach] `enumerate(flavors, start=1)` also exists if you want to initialize the counter at a different number, though I'm not sure I've ever seen it in the wild.
+> [!zach] `enumerate` also accepts a `start` argument — `enumerate(flavors, start=1)` lets you skip the `i + 1` entirely. I generally just do the `i+1` myself as it doesn't require any knowledge of Python trivia.
 
 ## Assignment
 
@@ -47,5 +47,7 @@ cones = ['sugar cone', 'chocolate cone', 'vanilla cone']
 flavors = ['vanilla', 'mint', 'strawberry']
 
 # Your code here that uses `enumerate`
-
+def format_menu(flavors):
+    my_numbered_list = ???
+    return  my_numbered_list
 ```
