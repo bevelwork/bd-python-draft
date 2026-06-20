@@ -55,9 +55,9 @@ So here are a few things to consider:
 
     Make a conscious decision on what you value in a given codebase and stick to it (don't let the decision just be made for you).
 1. Some python codebases __LOVE__ comprehensions, so you'll need to know this syntax even if you don't care for it.
-1. There are some sharp edges to comprehensions (We'll talk about these soon).
+1. There are some sharp edges to comprehensions — nesting is the big one (more on that next lesson).
 
-List comprehensions (when you're used to them), can communicate intent quickly and concisely.
+List comprehensions (when you're used to them) can communicate intent quickly and concisely.
 
 ## Assignment
 
