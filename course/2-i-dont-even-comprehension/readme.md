@@ -19,13 +19,13 @@ for cone in cones:
             menu.append(f'{flavor} {cone} with {topping}')
 ```
 
-Okay that's pretty straightforward if a bit nested, can we use a comprehension here?
+Okay, that's pretty straightforward if a bit nested — can we use a comprehension here?
 
 ```python
 menu = [f'{flavor} {cone} with {topping}' for cone in cones for flavor in flavors for topping in toppings]
 ```
 
-Well thats a bit longer, but its nice and concise, and avoids some whitespace nesting, but what if we go deeper?
+Well, that's a bit longer, but it's nice and concise, and avoids some whitespace nesting — but what if we go deeper?
 
 [inception meme, dream in a dream, or star wars "kylo more" meme]()
 
@@ -41,30 +41,34 @@ for cone in cones:
         continue
     for flavor in flavors:
         if flavor == 'chocolate':
+            continue
         for topping in toppings:
             if topping == 'top hat':
                 continue
             menu.append(f'{flavor} {cone} with {topping}')
 ```
 
-What would the the list comprehension look like here?
+What would the list comprehension look like here?
 
 ```python
 menu = [f'{flavor} {cone} with {topping}' for cone in cones for flavor in flavors for topping in toppings if cone != 'traffic' and flavor != 'chocolate' and topping != 'top hat']
 ```
 
-You can see where this might get a bit cumbersome. Different folks draw the line to different places. But to my taste I like comprehensions for "one level" of work/decision, and grab a traditional loop.
+You can see where this might get a bit cumbersome. Different folks draw the line to different places. But to my taste, I like comprehensions for "one level" of work/decision, and grab a traditional loop.
 
-> [!zach] I often am working on teams of folks that have various different backgrouns and specifically experience in writing `python`. Ergo I try not to use python-isms to the extreme you might otherwise as the plain loop primitives are pretty much always familiar regardless of background.
+> [!zach] I often am working on teams of folks that have various different backgrounds and specifically experience in writing `Python`. I try not to use Python-isms to the extreme you might otherwise, as the plain loop primitives are pretty much always familiar regardless of background.
 
 ## Assignment
 
-The bottle of __for__getfulness is beginning to wear off, but you are under its effects for a while longer. Return a list of all the odd incantations, each multiplied by 1_000_000, if the number is divisbile by 3 add the word "wub", and if its divisible by 7 add "wubwub".
+The bottle of __for__getfulness is beginning to wear off, but you're not quite there yet. The shop needs every valid spell combination — an incantation, a rune, and a wand — but some ingredients are duds. Build a list of all combinations, excluding the oddities included below:
 
 
 ```python
-incantations = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55]
+incantations = ["abracadabra", "alakazam", "krazaam"] # Not Krazaam
+runes = ["wub", "wubwub", "wompwomp"] # Not wompwomp
+potential_wands = ['stick', 'branch', 'carrot'] # Not carrot
 
 # Your code that definitely doesn't use `for` here
-odd_incantations = ???
+combinations = []
 ```
+
