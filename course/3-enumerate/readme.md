@@ -47,7 +47,7 @@ cones = ['sugar cone', 'chocolate cone', 'vanilla cone']
 flavors = ['vanilla', 'mint', 'strawberry']
 
 # Your code here that uses `enumerate`
-def format_menu(flavors):
+def format_menu(flavors, cones): 
     my_numbered_list = ???
     return  my_numbered_list
 ```
